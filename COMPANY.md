@@ -33,7 +33,7 @@ metadata:
     - gtm-au
     - consult
     - lift
-    - mkt-brand
+    - mkt-branch
     - sales-pipeline
     - hq
   readers:

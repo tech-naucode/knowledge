@@ -14,7 +14,7 @@ Source material as collected. **Low friction in, no promise of structure.**
 ## What does NOT go here
 
 - Final deliverables (those live in operating company output/)
-- Public-facing content (lives in mkt-brand)
+- Public-facing content (lives in mkt-branch)
 - Personal opinions without sourcing (start a structured `pattern` if it earns shape)
 
 ## Naming convention
