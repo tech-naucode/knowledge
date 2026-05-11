@@ -29,7 +29,7 @@ metadata:
     - tier: 03-ai-ready
       purpose: AI-injectable context
   writers:
-    - ipcom
+    - ip-com
     - gtm-au
     - consult
     - lift
